@@ -1,6 +1,7 @@
 import { useState } from "react";
 import bgCityDay from "./assets/background-city-day.png";
 import bgCityNight from "./assets/background-city-night.png";
+import { Button } from "@/components/ui/button";
 
 function App() {
   const [currentBg, setCurrentBg] = useState("city-day");
@@ -31,12 +32,12 @@ function App() {
         style={{ backgroundImage: `url(${getBgToDisplay()})` }}
         className="flex items-center justify-center w-1/3 h-full bg-cover bg-no-repeat bg-position-[center_bottom] rounded-xl"
       >
-        <button
-          className="bg-white p-5 cursor-pointer rounded-md"
+        <Button
+          className="cursor-pointer rounded-md"
           onClick={() => handleChangeBgToDisplay()}
         >
           Trocar o fundo
-        </button>
+        </Button>
       </div>
     </div>
   );
